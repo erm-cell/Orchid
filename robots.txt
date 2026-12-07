@@ -3,4 +3,4 @@ Allow: /
 Disallow: /checkout.html
 Disallow: /id-checkout.html
 
-Sitemap: https://vercel.appsitemap.xml
+Sitemap: https://reni-permata-pelangi-orchid.vercel.app/sitemap.xml

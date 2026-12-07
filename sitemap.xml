@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://vercel.app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vercel.app"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://vercel.appid.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vercel.app"/>
+    <loc>https://reni-permata-pelangi-orchid.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reni-permata-pelangi-orchid.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://reni-permata-pelangi-orchid.vercel.app/id.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reni-permata-pelangi-orchid.vercel.app/"/>
   </url>
   <url>
-    <loc>https://vercel.appid.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vercel.app"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://vercel.appid.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vercel.app"/>
+    <loc>https://reni-permata-pelangi-orchid.vercel.app/id.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reni-permata-pelangi-orchid.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://reni-permata-pelangi-orchid.vercel.app/id.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reni-permata-pelangi-orchid.vercel.app/"/>
   </url>
   <url>
-    <loc>https://vercel.appshop.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vercel.appshop.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://vercel.appid-shop.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vercel.appshop.html"/>
+    <loc>https://reni-permata-pelangi-orchid.vercel.app/shop.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reni-permata-pelangi-orchid.vercel.app/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://reni-permata-pelangi-orchid.vercel.app/id-shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reni-permata-pelangi-orchid.vercel.app/shop.html"/>
   </url>
   <url>
-    <loc>https://vercel.appid-shop.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vercel.appshop.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://vercel.appid-shop.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vercel.appshop.html"/>
+    <loc>https://reni-permata-pelangi-orchid.vercel.app/id-shop.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reni-permata-pelangi-orchid.vercel.app/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://reni-permata-pelangi-orchid.vercel.app/id-shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reni-permata-pelangi-orchid.vercel.app/shop.html"/>
   </url>
 </urlset>
