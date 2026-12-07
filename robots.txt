@@ -3,4 +3,4 @@ Allow: /
 Disallow: /checkout.html
 Disallow: /id-checkout.html
 
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://vercel.appsitemap.xml

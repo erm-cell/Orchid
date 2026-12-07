@@ -28,7 +28,7 @@ DESIGN.md  README.md
 ```
 
 ## Before going live
-1. **Domain.** Replace `https://YOUR-DOMAIN/` with your real URL in `index.html`, `shop.html`, `checkout.html`, `id.html`, `id-shop.html`, `id-checkout.html`, `robots.txt`, `sitemap.xml`. (Search-and-replace in any editor.) GitHub Pages URL looks like `https://username.github.io/repo/`.
+1. **Domain.** Replace `https://vercel.app` with your real URL in `index.html`, `shop.html`, `checkout.html`, `id.html`, `id-shop.html`, `id-checkout.html`, `robots.txt`, `sitemap.xml`. (Search-and-replace in any editor.) GitHub Pages URL looks like `https://username.github.io/repo/`.
 2. **Payment details.** Open `config.js` and fill `payments` (bank, e-wallet). Until then the invoice tells customers payment details come on WhatsApp.
 3. **Products.** Open `products.js`, copy the template, add products. Put product photos in the repo root and set `image: 'file.jpg'`.
 4. Optional: put a Stripe/PayPal/Xendit link in `paymentLink` so international customers can pay by card.
