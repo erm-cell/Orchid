@@ -17,21 +17,23 @@ window.PO_PRODUCTS = [
   {
     id: 'po-001',
     sku: 'PO-001',
-    name: { en: 'Dendrobium Sonia', id: 'Dendrobium Sonia' },
-    desc: { en: 'Dendrobium hybrid. Juvenile plant.', id: 'Anggrek Dendrobium hybrid. Ukuran remaja.' },
-    price: 45000,
-    image: 'po-001.jpg',
-    category: { en: 'Dendrobium Hybrid', id: 'Dendrobium Hybrid' },
+    name: { en: 'Dendrobium Baby Happy Holiday', id: 'Dendrobium Baby Happy Holiday' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-022.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
     inStock: true
   },
   {
     id: 'po-002',
     sku: 'PO-002',
-    name: { en: 'Dendrobium Caesar', id: 'Dendrobium Caesar' },
-    desc: { en: 'Dendrobium hybrid. Juvenile plant.', id: 'Anggrek Dendrobium hybrid. Ukuran remaja.' },
-    price: 45000,
-    image: 'po-002.jpg',
-    category: { en: 'Dendrobium Hybrid', id: 'Dendrobium Hybrid' },
+    name: { en: 'Dendrobium White Dragon Angel', id: 'Dendrobium White Dragon Angel' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-016.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
     inStock: true
   },
   {
@@ -170,12 +172,11 @@ window.PO_PRODUCTS = [
   {
     id: 'po-016',
     sku: 'PO-016',
-    name: { en: 'Dendrobium White Dragon Angel', id: 'Dendrobium White Dragon Angel' },
-    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
-    price: 65000,
-    image: 'po-016.jpg',
-    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
-    badge: { en: 'Special', id: 'Special' },
+    name: { en: 'Dendrobium Caesar', id: 'Dendrobium Caesar' },
+    desc: { en: 'Dendrobium hybrid. Juvenile plant.', id: 'Anggrek Dendrobium hybrid. Ukuran remaja.' },
+    price: 45000,
+    image: 'po-002.jpg',
+    category: { en: 'Dendrobium Hybrid', id: 'Dendrobium Hybrid' },
     inStock: true
   },
   {
@@ -234,14 +235,13 @@ window.PO_PRODUCTS = [
     inStock: true
   },
   {
-    id: 'po-022',
-    sku: 'PO-022',
-    name: { en: 'Dendrobium Baby Happy Holiday', id: 'Dendrobium Baby Happy Holiday' },
-    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
-    price: 65000,
-    image: 'po-022.jpg',
-    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
-    badge: { en: 'Special', id: 'Special' },
+    id: 'po-024',
+    sku: 'PO-024',
+    name: { en: 'Dendrobium Sonia', id: 'Dendrobium Sonia' },
+    desc: { en: 'Dendrobium hybrid. Juvenile plant.', id: 'Anggrek Dendrobium hybrid. Ukuran remaja.' },
+    price: 45000,
+    image: 'po-001.jpg',
+    category: { en: 'Dendrobium Hybrid', id: 'Dendrobium Hybrid' },
     inStock: true
   },
   {
