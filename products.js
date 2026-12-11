@@ -1,4 +1,4 @@
-// Product list (Dendrobium Hybrid catalogue). Empty list = friendly empty state.
+// Product list (Dendrobium Hybrid + Special catalogue). Empty list = friendly empty state.
 // Add products between the brackets. Copy this template for each product:
 //
 //   {
@@ -132,6 +132,160 @@ window.PO_PRODUCTS = [
     price: 45000,
     image: 'po-012.jpg',
     category: { en: 'Dendrobium Hybrid', id: 'Dendrobium Hybrid' },
+    inStock: true
+  },
+  {
+    id: 'po-013',
+    sku: 'PO-013',
+    name: { en: 'Dendrobium Caesar Red', id: 'Dendrobium Caesar Red' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-013.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-014',
+    sku: 'PO-014',
+    name: { en: 'Dendrobium Caesar Bangkok', id: 'Dendrobium Caesar Bangkok' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-014.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-015',
+    sku: 'PO-015',
+    name: { en: 'Dendrobium Banana Royal', id: 'Dendrobium Banana Royal' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-015.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-016',
+    sku: 'PO-016',
+    name: { en: 'Dendrobium White Dragon Angel', id: 'Dendrobium White Dragon Angel' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-016.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-017',
+    sku: 'PO-017',
+    name: { en: 'Dendrobium King Dragon Tom', id: 'Dendrobium King Dragon Tom' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-017.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-018',
+    sku: 'PO-018',
+    name: { en: 'Dendrobium King Dragon Stripe', id: 'Dendrobium King Dragon Stripe' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-018.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-019',
+    sku: 'PO-019',
+    name: { en: 'Dendrobium Jonea', id: 'Dendrobium Jonea' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-019.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-020',
+    sku: 'PO-020',
+    name: { en: 'Dendrobium Thongchai Gold x Lasianthera', id: 'Dendrobium Thongchai Gold x Lasianthera' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-020.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-021',
+    sku: 'PO-021',
+    name: { en: 'Dendrobium Shavine', id: 'Dendrobium Shavine' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-021.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-022',
+    sku: 'PO-022',
+    name: { en: 'Dendrobium Baby Happy Holiday', id: 'Dendrobium Baby Happy Holiday' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-022.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-023',
+    sku: 'PO-023',
+    name: { en: 'Dendrobium Indonesia Raya', id: 'Dendrobium Indonesia Raya' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-023.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-024',
+    sku: 'PO-024',
+    name: { en: 'Dendrobium Big White', id: 'Dendrobium Big White' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-024.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-025',
+    sku: 'PO-025',
+    name: { en: 'Dendrobium Ocean Blue', id: 'Dendrobium Ocean Blue' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-025.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
+    inStock: true
+  },
+  {
+    id: 'po-026',
+    sku: 'PO-026',
+    name: { en: 'Dendrobium Tuesday Delight', id: 'Dendrobium Tuesday Delight' },
+    desc: { en: 'Dendrobium hybrid special. Juvenile plant.', id: 'Anggrek Dendrobium hybrid special. Ukuran remaja.' },
+    price: 65000,
+    image: 'po-026.jpg',
+    category: { en: 'Dendrobium Hybrid Special', id: 'Dendrobium Hybrid Special' },
+    badge: { en: 'Special', id: 'Special' },
     inStock: true
   }
 ];
